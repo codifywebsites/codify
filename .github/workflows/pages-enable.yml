@@ -1,9 +1,10 @@
-name: Enable and publish Codify Pages
+name: Build and deploy Codify website
 
 on:
   push:
-    branches:
-      - main
+    branches: [main]
+    paths-ignore:
+      - ".bootstrap/**"
   workflow_dispatch:
 
 permissions:
@@ -16,35 +17,62 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Restore original Codify project archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -d .bootstrap
+          cat .bootstrap/codify-site-publish-part-* > /tmp/codify-site-publish.tar.xz.b64
+          base64 --decode /tmp/codify-site-publish.tar.xz.b64 > /tmp/codify-site-publish.tar.xz
+          xz --test /tmp/codify-site-publish.tar.xz
+          tar -xJf /tmp/codify-site-publish.tar.xz -C /tmp
+          test -f /tmp/codify-site/package.json
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: /tmp/codify-site/package.json
+
+      - name: Install dependencies
+        working-directory: /tmp/codify-site
+        run: npm install
+
+      - name: Type-check
+        working-directory: /tmp/codify-site
+        run: npm run typecheck
+
+      - name: Build website
+        working-directory: /tmp/codify-site
+        run: npm run build
+        env:
+          VITE_SUPABASE_URL: https://spgbhbxkgtglsvlnrrbu.supabase.co
+          VITE_SUPABASE_ANON_KEY: sb_publishable_jwYiaDvqODTlC_P8uxrICA_S5em6PeM
+          VITE_PUBLIC_SITE_URL: https://codifywebsites.github.io/codify/
+          VITE_CHATLING_ID: ""
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/codify-site/dist
+
   deploy:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+    needs: build
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Enable GitHub Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
-
-      - name: Prepare static website
-        shell: bash
-        run: |
-          set -euo pipefail
-          mkdir -p _site
-          cp index.html admin.html privacy.html terms.html robots.txt sitemap.xml _site/
-          touch _site/.nojekyll
-          test -s _site/index.html
-          test -s _site/admin.html
-
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: ./_site
-
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
