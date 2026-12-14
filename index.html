@@ -111,7 +111,7 @@ const SUPABASE_KEY="sb_publishable_jwYiaDvqODTlC_P8uxrICA_S5em6PeM";
 const SITE_URL="https://codifywebsites.github.io/codify/";
 const endpoint=(name)=>SUPABASE_URL+"/functions/v1/"+name;
 async function callFunction(name,body){
- const response=await fetch(endpoint(name),{method:"POST",headers:{"Content-Type":"application/json","apikey":SUPABASE_KEY,"Authorization":"Bearer "+SUPABASE_KEY},body:JSON.stringify(body)});
+ const response=await fetch(endpoint(name),{method:"POST",headers:{"Content-Type":"application/json","apikey":SUPABASE_KEY},body:JSON.stringify(body)});
  const payload=await response.json().catch(()=>({}));
  if(!response.ok)throw new Error(payload.error||payload.message||"Something went wrong. Please try again.");
  return payload;
