@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b0e">
+<title>Codify — Digital experiences built to move business forward</title>
+<meta name="description" content="Codify brings strategy, website design, development, e-commerce and search foundations together for growing businesses across the GCC.">
+<link rel="canonical" href="https://codifywebsites.github.io/codify/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Codify — Built to be found. Designed to convert.">
+<meta property="og:description" content="A digital partner for strategy, design, development and ongoing care.">
+<meta property="og:url" content="https://codifywebsites.github.io/codify/">
+<style>
+:root{color-scheme:dark;--bg:#090b0e;--panel:#101419;--panel2:#151b21;--line:rgba(221,229,237,.13);--muted:#9aa4af;--white:#f3f5f7;--silver:#c4cbd2;--accent:#dce2e8;--max:1180px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;background:radial-gradient(ellipse at 78% 8%,rgba(157,172,188,.09),transparent 30%),var(--bg);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button,a{ -webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #d9e0e7;outline-offset:3px}.container{width:min(var(--max),calc(100% - 48px));margin:auto}.eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#aab3bc;font-weight:700}.muted{color:var(--muted)}.silver{background:linear-gradient(110deg,#fff 0%,#aeb7c0 38%,#eef1f4 60%,#89939e 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+header{position:sticky;top:0;z-index:20;background:rgba(9,11,14,.82);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:28px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.22em;font-size:17px}.brand-mark{width:34px;height:30px}.nav-links{display:flex;align-items:center;gap:28px;color:#bac2ca;font-size:13px}.nav-links a:hover{color:white}.nav-actions{display:flex;gap:10px;align-items:center}.menu-toggle{display:none;background:none;color:white;border:1px solid var(--line);border-radius:8px;padding:9px 12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 19px;border-radius:3px;font-size:12px;font-weight:750;letter-spacing:.04em;border:1px solid transparent;cursor:pointer;transition:.2s}.btn-primary{background:linear-gradient(125deg,#f4f6f8,#b8c0c8);color:#101419}.btn-primary:hover{filter:brightness(1.08);transform:translateY(-2px)}.btn-outline{border-color:rgba(223,230,237,.28);color:#edf1f4;background:transparent}.btn-outline:hover{border-color:#e4e9ee;background:rgba(255,255,255,.05)}.btn-small{padding:10px 14px}
+.hero{min-height:675px;position:relative;overflow:hidden;display:flex;align-items:center;border-bottom:1px solid var(--line)}.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(90deg,#000,transparent 85%);pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:48px;align-items:center;position:relative;padding:78px 0 100px}.hero-copy{max-width:650px}.status{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:30px;padding:8px 13px;margin-bottom:24px;color:#b8c0c8;font-size:10px;letter-spacing:.15em;text-transform:uppercase}.status i{width:7px;height:7px;background:#b6c4d0;box-shadow:0 0 15px #c6d3df;border-radius:50%}.hero h1{font-size:clamp(46px,6.3vw,82px);line-height:1.03;letter-spacing:-.055em;font-weight:650;margin:0 0 25px}.hero-copy>p{max-width:555px;color:#aab3bc;font-size:16px;line-height:1.9;margin-bottom:30px}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap}.hero-meta{display:flex;gap:24px;flex-wrap:wrap;margin-top:34px;color:#929da8;font-size:11px}.hero-art{min-height:400px;position:relative;display:grid;place-items:center}.orbit{position:absolute;border:1px solid rgba(219,228,237,.17);border-radius:50%;transform:rotate(-23deg)}.orbit.one{width:390px;height:290px}.orbit.two{width:470px;height:350px;transform:rotate(31deg)}.cross{position:absolute;height:1px;width:430px;background:linear-gradient(90deg,transparent,rgba(226,233,239,.24),transparent)}.cross.one{transform:rotate(28deg)}.cross.two{transform:rotate(-28deg)}.mark-large{width:min(100%,410px);filter:drop-shadow(0 24px 70px rgba(210,220,230,.12));position:relative}.art-caption{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);width:80%;display:flex;justify-content:space-between;color:#737f8b;font-size:9px;letter-spacing:.18em}.hero-scroll{position:absolute;bottom:23px;left:max(24px,calc((100% - var(--max))/2));color:#84909c;font-size:9px;text-transform:uppercase;letter-spacing:.18em}
+section.section{padding:108px 0;border-bottom:1px solid var(--line)}.intro-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px}.intro-statement{font-size:clamp(27px,3.1vw,42px);line-height:1.35;letter-spacing:-.035em;max-width:770px;margin:0 0 25px}.intro-statement em{font-style:normal;color:#aab4bf}.intro-support{color:var(--muted);max-width:660px;font-size:14px;line-height:1.9}
+.section-heading{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:42px}.section-heading h2{font-size:clamp(30px,4vw,48px);line-height:1.12;letter-spacing:-.045em;font-weight:600;margin:12px 0 0}.section-heading p{max-width:420px;color:var(--muted);font-size:13px;line-height:1.85;margin:0}
+.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.service-card{min-height:265px;padding:25px 23px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.018));border:1px solid var(--line);position:relative;transition:.25s}.service-card:hover{transform:translateY(-5px);border-color:rgba(226,235,244,.34)}.service-no{color:#7d8995;font-size:10px;letter-spacing:.18em}.service-symbol{font-size:22px;color:#d4dbe2}.service-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:38px}.service-card h3{font-size:18px;line-height:1.35;margin:0 0 12px;font-weight:600}.service-card p{font-size:12px;color:#9ea9b3;line-height:1.8;margin:0 0 20px}.service-tag{font-size:9px;color:#c3cbd2;letter-spacing:.09em;text-transform:uppercase}
+.industries{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.industry{min-height:260px;position:relative;overflow:hidden;padding:25px;border:1px solid var(--line);background:radial-gradient(ellipse at 70% 20%,rgba(184,196,208,.16),transparent 45%),linear-gradient(135deg,#171e25,#0e1216)}.industry:nth-child(2){background:radial-gradient(ellipse at 20% 10%,rgba(185,195,204,.13),transparent 42%),linear-gradient(135deg,#151c20,#0b0f13)}.industry:nth-child(3){background:radial-gradient(ellipse at 75% 75%,rgba(183,193,204,.15),transparent 45%),linear-gradient(135deg,#1a1d22,#0a0d10)}.industry:after{content:"";position:absolute;width:200px;height:200px;right:-60px;top:-55px;border:1px solid rgba(240,245,250,.13);border-radius:50%;box-shadow:0 0 0 22px rgba(255,255,255,.015),0 0 0 48px rgba(255,255,255,.012)}.industry span{font-size:9px;letter-spacing:.15em;color:#a6b0ba;text-transform:uppercase}.industry h3{font-size:27px;line-height:1.1;margin:80px 0 8px;font-weight:600}.industry p{font-size:12px;color:#a4adb7;max-width:260px}
+.work-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:14px}.concept{border:1px solid var(--line);background:#11171d;min-height:310px;padding:30px;position:relative;overflow:hidden}.concept-main{background:linear-gradient(120deg,rgba(5,7,9,.1),rgba(5,7,9,.4)),radial-gradient(ellipse at 75% 30%,rgba(185,198,211,.19),transparent 40%),#13191f}.concept .eyebrow{color:#aab4bf}.concept h3{font-size:32px;line-height:1.15;max-width:440px;letter-spacing:-.035em;margin:70px 0 12px}.concept p{font-size:12px;color:#a3adb6;max-width:440px}.concept-mini{display:grid;grid-template-rows:1fr 1fr;gap:14px}.concept-mini .concept{min-height:148px}.concept-mini h3{font-size:23px;margin:40px 0 0}.concept-disclaimer{font-size:10px;color:#808b96;margin-top:18px}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px}.process-step{border-top:1px solid rgba(223,232,240,.24);padding-top:20px}.process-no{font-size:10px;color:#b7c0c9;letter-spacing:.15em}.process-step h3{font-size:19px;margin:36px 0 12px}.process-step p{font-size:12px;color:#9fa9b3;line-height:1.9;max-width:245px}
+.split-cta{display:flex;align-items:center;justify-content:space-between;gap:40px;padding:44px;background:linear-gradient(110deg,#1a2129,#11171d);border:1px solid rgba(227,234,241,.2)}.split-cta h2{font-size:clamp(26px,3.5vw,40px);line-height:1.15;margin:12px 0}.split-cta p{max-width:600px;color:#a1acb6;font-size:13px}
+.booking-layout{display:grid;grid-template-columns:1.15fr .85fr;gap:50px}.booking-box,.contact-box{background:#11171d;border:1px solid var(--line);padding:30px}.booking-box h3,.contact-box h3{margin:10px 0 8px;font-size:24px}.booking-box>p,.contact-box>p{color:var(--muted);font-size:12px;line-height:1.8}.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field{display:grid;gap:7px;margin:14px 0}.field label{font-size:10px;color:#c1c9d0;letter-spacing:.05em}.field input,.field select,.field textarea{width:100%;background:#090d11;border:1px solid rgba(226,235,242,.16);color:#f1f4f6;padding:13px 12px;border-radius:2px}.field input::placeholder,.field textarea::placeholder{color:#68737e}.field select{color-scheme:dark}.field textarea{min-height:110px;resize:vertical}.form-note{font-size:11px;color:#9eabb6;margin-top:15px;line-height:1.7}.status-message{font-size:12px;margin-top:13px;color:#cbd4dc;min-height:18px}.status-message.error{color:#f0b7a9}.status-message.success{color:#bde5ca}.slots{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}.slot{padding:9px 12px;background:#202933;border:1px solid #46515d;color:#eef1f4;cursor:pointer;font-size:11px}.slot.selected{background:#dce2e8;color:#11171d}.honeypot{position:absolute;left:-10000px;opacity:0}
+.contact-links{display:grid;gap:16px;margin-top:28px}.contact-links a{padding-bottom:14px;border-bottom:1px solid var(--line);font-size:13px}.contact-links small{display:block;color:#8d99a4;font-size:9px;letter-spacing:.16em;margin-bottom:4px}
+footer{padding:42px 0}.footer-main{display:flex;align-items:flex-start;justify-content:space-between;gap:30px}.footer-links{display:flex;gap:20px;flex-wrap:wrap;color:#9ea8b2;font-size:11px}.footer-bottom{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);padding-top:18px;margin-top:38px;color:#78848f;font-size:10px}
+@media(max-width:960px){.hero-grid{grid-template-columns:1fr .85fr;gap:20px}.services-grid{grid-template-columns:repeat(2,1fr)}.booking-layout{grid-template-columns:1fr}.industries{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:720px){.container{width:min(var(--max),calc(100% - 36px))}.nav{height:68px}.nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:#0d1115;padding:20px 24px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.nav-links.open{display:flex}.nav-actions .btn{display:none}.menu-toggle{display:block}.hero{min-height:0}.hero-grid{grid-template-columns:1fr;padding:70px 0 80px}.hero h1{font-size:clamp(45px,12vw,68px)}.hero-art{min-height:280px;margin-top:5px}.orbit.one{width:280px;height:210px}.orbit.two{width:340px;height:250px}.mark-large{width:min(100%,300px)}.cross{width:300px}.art-caption{bottom:12px}.hero-meta{gap:12px}.intro-grid,.work-grid{grid-template-columns:1fr;gap:24px}section.section{padding:76px 0}.section-heading{display:block}.section-heading p{margin-top:15px}.industries{grid-template-columns:1fr}.industry{min-height:220px}.industry h3{margin-top:55px}.process-grid{grid-template-columns:repeat(2,1fr);row-gap:32px}.concept-mini{grid-template-rows:auto}.concept-mini .concept{min-height:130px}.split-cta{display:block;padding:28px}.split-cta .btn{margin-top:14px}.field-grid{grid-template-columns:1fr}.booking-box,.contact-box{padding:22px}.footer-main,.footer-bottom{display:block}.footer-links{margin-top:20px}.footer-bottom span{display:block;margin-top:8px}}
+@media(max-width:420px){.services-grid{grid-template-columns:1fr}.process-grid{grid-template-columns:1fr}.hero-buttons .btn{width:100%}.brand{font-size:15px}.hero-art{min-height:240px}}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#top" aria-label="Codify home">
+<svg class="brand-mark" viewBox="0 0 320 250" aria-hidden="true"><defs><linearGradient id="metal" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".34" stop-color="#9ca6b0"/><stop offset=".58" stop-color="#edf1f4"/><stop offset="1" stop-color="#7d8995"/></linearGradient></defs><path d="M277 30H110L35 98v54l75 68h167l-57-54H130l-39-35v-12l39-35h90z" fill="url(#metal)"/></svg>
+CODIFY</a>
+<nav class="nav-links" id="navLinks"><a href="#services">Services</a><a href="#industries">Who we help</a><a href="#approach">Our approach</a><a href="#work">Concepts</a><a href="#contact">Contact</a></nav>
+<div class="nav-actions"><a class="btn btn-outline btn-small" href="#booking">Book a call</a><button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menu</button></div>
+</div></header>
+<main id="top">
+<section class="hero"><div class="container hero-grid">
+<div class="hero-copy">
+<div class="status"><i></i> Strategy · Design · Development · Support</div>
+<h1>Built to be found.<br><span class="silver">Designed to convert.</span></h1>
+<p>We bring strategy, design and technology together to make your business easier to discover, easier to trust and easier to choose.</p>
+<div class="hero-buttons"><a class="btn btn-primary" href="#booking">Start a conversation <span>↗</span></a><a class="btn btn-outline" href="#services">Explore capabilities <span>→</span></a></div>
+<div class="hero-meta"><span>✦ Built with care</span><span>◎ Across the GCC</span><span>◇ Strategy to support</span></div>
+</div>
+<div class="hero-art" aria-hidden="true"><div class="orbit one"></div><div class="orbit two"></div><div class="cross one"></div><div class="cross two"></div><svg class="mark-large" viewBox="0 0 320 250"><defs><linearGradient id="heroMetal" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".28" stop-color="#929ca6"/><stop offset=".52" stop-color="#f4f5f6"/><stop offset=".8" stop-color="#69737e"/><stop offset="1" stop-color="#e4e8ec"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="8"/></filter></defs><path d="M277 30H110L35 98v54l75 68h167l-57-54H130l-39-35v-12l39-35h90z" fill="#dce4ec" opacity=".17" filter="url(#glow)"/><path d="M277 30H110L35 98v54l75 68h167l-57-54H130l-39-35v-12l39-35h90z" fill="url(#heroMetal)"/></svg><div class="art-caption"><span>CODIFY / DIGITAL STUDIO</span><span>01 — 06 / GCC</span></div></div>
+</div><a class="hero-scroll" href="#intro">Scroll to explore ↓</a></section>
+
+<section class="section" id="intro"><div class="container intro-grid"><div><span class="eyebrow">A DIGITAL PARTNER, NOT JUST A DEVELOPER</span></div><div><p class="intro-statement">The right digital presence makes your business easier to <em>discover</em>, easier to trust and easier to choose.</p><p class="intro-support">Codify brings strategy, design, development and ongoing care together—so your website works as hard as the business behind it. Every engagement starts with the outcome you need, not a one-size-fits-all template.</p></div></div></section>
+
+<section class="section" id="services"><div class="container"><div class="section-heading"><div><span class="eyebrow">CAPABILITIES / 01—04</span><h2>Connected services.<br><span class="silver">Clear business outcomes.</span></h2></div><p>From a focused landing page to a connected digital platform, we shape the right solution around your audience, priorities and growth plans.</p></div>
+<div class="services-grid">
+<article class="service-card"><div class="service-top"><span class="service-no">01 / STRATEGY + BUILD</span><span class="service-symbol">◈</span></div><h3>Website design & development</h3><p>Distinctive, responsive websites designed around your business and the people you serve.</p><span class="service-tag">Strategy · UX · Development</span></article>
+<article class="service-card"><div class="service-top"><span class="service-no">02 / DIGITAL SOLUTIONS</span><span class="service-symbol">▧</span></div><h3>E-commerce & digital solutions</h3><p>Thoughtful online stores, booking flows, catalogues and specialist business experiences.</p><span class="service-tag">Commerce · Integrations · Systems</span></article>
+<article class="service-card"><div class="service-top"><span class="service-no">03 / DISCOVERY</span><span class="service-symbol">⌕</span></div><h3>SEO & search visibility</h3><p>Technical foundations, structured content and a clearer path towards organic discovery.</p><span class="service-tag">Technical SEO · Content · Analytics</span></article>
+<article class="service-card"><div class="service-top"><span class="service-no">04 / LONG-TERM CARE</span><span class="service-symbol">⌘</span></div><h3>Hosting, maintenance & support</h3><p>Practical hosting guidance, maintenance and considered improvements after launch.</p><span class="service-tag">Hosting · Maintenance · Support</span></article>
+</div></div></section>
+
+<section class="section" id="industries"><div class="container"><div class="section-heading"><div><span class="eyebrow">WHO WE HELP</span><h2>Built around the way<br><span class="silver">your customers choose.</span></h2></div><p>We work across industries, tailoring each digital experience to the decision your customers need to make.</p></div>
+<div class="industries">
+<article class="industry"><span>01 / HOSPITALITY</span><h3>Restaurants · Cafés · Hotels</h3><p>Menus, reservations, location and local discovery—made clearer for your guests.</p></article>
+<article class="industry"><span>02 / WELLNESS</span><h3>Clinics · Salons · Gyms</h3><p>Services, trust, team information and appointment journeys designed around people.</p></article>
+<article class="industry"><span>03 / RETAIL</span><h3>Stores · Brands · E-commerce</h3><p>Products, catalogues and online shopping experiences that make the next step simple.</p></article>
+</div>
+<p class="form-note">Also supporting professional services, specialist businesses and organisations across Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain and Oman.</p>
+</div></section>
+
+<section class="section" id="work"><div class="container"><div class="section-heading"><div><span class="eyebrow">DESIGN EXPLORATIONS</span><h2>Good digital work<br><span class="silver">starts with intent.</span></h2></div><p>We explore the structure, visual language and customer journey before the build begins.</p></div>
+<div class="work-grid"><article class="concept concept-main"><span class="eyebrow">HOSPITALITY / CONCEPT 001</span><h3>A digital front door for a modern restaurant.</h3><p>A responsive experience built around atmosphere, menus, location and reservations.</p></article>
+<div class="concept-mini"><article class="concept"><span class="eyebrow">COMMERCE / CONCEPT 002</span><h3>Considered by design.</h3></article><article class="concept"><span class="eyebrow">WELLNESS / CONCEPT 003</span><h3>Make space for better.</h3></article></div></div>
+<p class="concept-disclaimer">Concept explorations are illustrative design studies, not completed client projects or claimed business results.</p>
+</div></section>
+
+<section class="section" id="approach"><div class="container"><div class="section-heading"><div><span class="eyebrow">HOW WE WORK</span><h2>A thoughtful process.<br><span class="silver">A clearer next step.</span></h2></div><p>Good work moves faster when the requirements, responsibilities and approvals are clear from the beginning.</p></div>
+<div class="process-grid">
+<div class="process-step"><span class="process-no">01 / DISCOVER</span><h3>Understand</h3><p>We learn about your business, audience and what a successful website needs to achieve.</p></div>
+<div class="process-step"><span class="process-no">02 / DESIGN</span><h3>Shape</h3><p>We define the structure, visual direction and customer journey before development begins.</p></div>
+<div class="process-step"><span class="process-no">03 / DEVELOP</span><h3>Build & refine</h3><p>We build, test and refine a responsive experience with solid technical foundations.</p></div>
+<div class="process-step"><span class="process-no">04 / LAUNCH & GROW</span><h3>Support</h3><p>We launch with care, hand over clearly and can support the website as your business evolves.</p></div>
+</div></div></section>
+
+<section class="section" id="booking"><div class="container"><div class="section-heading"><div><span class="eyebrow">BOOK A CONSULTATION</span><h2>Start with a good<br><span class="silver">conversation.</span></h2></div><p>Choose a discovery call to share your goals, or a strategy call for a more detailed discussion about your website or digital requirements.</p></div>
+<div class="booking-layout">
+<div class="booking-box"><span class="eyebrow">01 / SELECT YOUR CALL</span><h3>Find a time that works.</h3><p>All times are shown in Africa/Cairo. Availability is checked against the Codify calendar.</p>
+<div class="field-grid"><div class="field"><label for="serviceType">Appointment type</label><select id="serviceType"><option value="discovery-call">Discovery consultation · 15 minutes</option><option value="strategy-call">Website strategy call · 30 minutes</option></select></div><div class="field"><label for="bookingDate">Choose a date</label><input id="bookingDate" type="date"></div></div>
+<button class="btn btn-primary" id="checkSlots" type="button">Check availability →</button><div id="slots" class="slots"></div><div id="bookingStatus" class="status-message" role="status"></div>
+<form id="bookingForm" hidden><div class="field-grid"><div class="field"><label for="bookName">Your name</label><input id="bookName" name="name" required maxlength="120"></div><div class="field"><label for="bookEmail">Email address</label><input id="bookEmail" name="email" type="email" required></div><div class="field"><label for="bookCompany">Business name</label><input id="bookCompany" name="company" required></div><div class="field"><label for="bookCountry">Country</label><select id="bookCountry" name="country" required><option value="">Select country</option><option>Saudi Arabia</option><option>United Arab Emirates</option><option>Kuwait</option><option>Qatar</option><option>Bahrain</option><option>Oman</option><option>Other</option></select></div></div><div class="field"><label for="bookWebsite">Website (optional)</label><input id="bookWebsite" name="website" placeholder="https://"></div><div class="field"><label for="bookProject">What would you like to discuss?</label><textarea id="bookProject" name="project" maxlength="3000"></textarea></div><button class="btn btn-primary" type="submit" id="confirmBooking">Confirm consultation →</button></form>
+</div>
+<aside class="contact-box"><span class="eyebrow">PREFER A DIRECT MESSAGE?</span><h3>We can take it from here.</h3><p>Tell us a little about your project, the challenge you want to solve and what you would like your website to achieve.</p><div class="contact-links"><a href="mailto:codify.websites@gmail.com"><small>EMAIL</small>codify.websites@gmail.com ↗</a><a href="https://wa.me/201013796632" target="_blank" rel="noopener"><small>WHATSAPP</small>+20 101 379 6632 ↗</a></div><p class="form-note">Working hours: every day, 12:00 PM–11:30 PM Cairo time.</p></aside>
+</div></div></section>
+
+<section class="section" id="contact"><div class="container"><div class="section-heading"><div><span class="eyebrow">PROJECT ENQUIRY</span><h2>Tell us what you<br><span class="silver">want to move forward.</span></h2></div><p>Share a few details and Codify will review your enquiry. No generic package or unrealistic promise—just a practical next step.</p></div>
+<div class="booking-layout">
+<form class="booking-box" id="contactForm"><div class="field-grid"><div class="field"><label for="contactName">Your name</label><input id="contactName" name="name" required maxlength="120"></div><div class="field"><label for="contactEmail">Work email</label><input id="contactEmail" name="email" type="email" required maxlength="200"></div><div class="field"><label for="contactBusiness">Business name</label><input id="contactBusiness" name="business"></div><div class="field"><label for="contactCountry">Country</label><select id="contactCountry" name="country"><option value="">Select country</option><option>Saudi Arabia</option><option>United Arab Emirates</option><option>Kuwait</option><option>Qatar</option><option>Bahrain</option><option>Oman</option><option>Other</option></select></div></div><div class="field"><label for="contactService">What do you need?</label><select id="contactService" name="service"><option>Website design & development</option><option>E-commerce website</option><option>SEO & search visibility</option><option>Hosting & maintenance</option><option>Bilingual website</option><option>Custom digital solution</option><option>Not sure yet</option></select></div><div class="field"><label for="contactMessage">Tell us about your project</label><textarea id="contactMessage" name="message" required maxlength="4000" placeholder="Your goals, requirements, or what is not working today…"></textarea></div><div class="honeypot" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div><button class="btn btn-primary" type="submit" id="sendEnquiry">Send project enquiry →</button><div id="contactStatus" class="status-message" role="status"></div></form>
+<div class="contact-box"><span class="eyebrow">CODIFY / DIGITAL STUDIO</span><h3>Digital presence with a purpose.</h3><p>From strategy to launch and ongoing care, we help businesses create clearer digital experiences and better customer journeys.</p><div class="contact-links"><a href="mailto:codify.websites@gmail.com"><small>EMAIL</small>codify.websites@gmail.com ↗</a><a href="https://wa.me/201013796632" target="_blank" rel="noopener"><small>WHATSAPP</small>+20 101 379 6632 ↗</a><a href="admin.html"><small>PRIVATE STUDIO</small>Administrator sign-in ↗</a></div></div>
+</div></div></section>
+
+<section class="section"><div class="container split-cta"><div><span class="eyebrow">READY WHEN YOU ARE</span><h2>Make the next step clearer.</h2><p>Start with a discovery conversation. We’ll understand your requirements and help define a realistic route forward.</p></div><a class="btn btn-primary" href="#booking">Book a consultation ↗</a></div></section>
+</main>
+<footer><div class="container"><div class="footer-main"><a class="brand" href="#top"><svg class="brand-mark" viewBox="0 0 320 250" aria-hidden="true"><path d="M277 30H110L35 98v54l75 68h167l-57-54H130l-39-35v-12l39-35h90z" fill="#c8d0d8"/></svg>CODIFY</a><div class="footer-links"><a href="#services">Services</a><a href="#booking">Book a call</a><a href="#contact">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="admin.html">Studio login</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> Codify Digital Studio. All rights reserved.</span><span>Built to be found. Designed to convert.</span></div></div></footer>
+
+<script>
+const SUPABASE_URL="https://spgbhbxkgtglsvlnrrbu.supabase.co";
+const SUPABASE_KEY="sb_publishable_jwYiaDvqODTlC_P8uxrICA_S5em6PeM";
+const SITE_URL="https://codifywebsites.github.io/codify/";
+const endpoint=(name)=>SUPABASE_URL+"/functions/v1/"+name;
+async function callFunction(name,body){
+ const response=await fetch(endpoint(name),{method:"POST",headers:{"Content-Type":"application/json","apikey":SUPABASE_KEY,"Authorization":"Bearer "+SUPABASE_KEY},body:JSON.stringify(body)});
+ const payload=await response.json().catch(()=>({}));
+ if(!response.ok)throw new Error(payload.error||payload.message||"Something went wrong. Please try again.");
+ return payload;
+}
+document.getElementById("year").textContent=new Date().getFullYear();
+const menuToggle=document.getElementById("menuToggle"),navLinks=document.getElementById("navLinks");
+menuToggle.addEventListener("click",()=>{const open=navLinks.classList.toggle("open");menuToggle.setAttribute("aria-expanded",String(open));});
+navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{navLinks.classList.remove("open");menuToggle.setAttribute("aria-expanded","false");}));
+if(location.hash.startsWith("#/admin")){const query=location.hash.split("?")[1]||"";location.replace(SITE_URL+"admin.html"+(query?"?"+query:""));}
+const dateInput=document.getElementById("bookingDate");
+const cairoToday=new Intl.DateTimeFormat("en-CA",{timeZone:"Africa/Cairo",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date());
+dateInput.min=cairoToday;dateInput.value=cairoToday;
+let selectedSlot=null;
+const slotContainer=document.getElementById("slots"),bookingStatus=document.getElementById("bookingStatus"),bookingForm=document.getElementById("bookingForm");
+document.getElementById("checkSlots").addEventListener("click",async()=>{
+ const date=dateInput.value,serviceSlug=document.getElementById("serviceType").value;
+ selectedSlot=null;bookingForm.hidden=true;slotContainer.innerHTML="";bookingStatus.className="status-message";bookingStatus.textContent="Checking the Codify calendar…";
+ if(!date){bookingStatus.textContent="Choose a date first.";return;}
+ try{
+  const result=await callFunction("public-availability",{date,timezone:"Africa/Cairo",serviceSlug});
+  if(!result.calendarConnected){bookingStatus.textContent="Online booking is not open yet. Please email or WhatsApp Codify to arrange your call.";return;}
+  if(!result.slots||!result.slots.length){bookingStatus.textContent="No open times on this date. Try another day.";return;}
+  result.slots.forEach(slot=>{
+   const button=document.createElement("button");button.type="button";button.className="slot";button.textContent=slot.label;
+   button.addEventListener("click",()=>{selectedSlot=slot;slotContainer.querySelectorAll("button").forEach(b=>b.classList.remove("selected"));button.classList.add("selected");bookingForm.hidden=false;bookingStatus.textContent="Selected "+slot.label+" Cairo time.";});
+   slotContainer.appendChild(button);
+  });
+  bookingStatus.textContent="Choose an available time. All times are Cairo time.";
+ }catch(error){bookingStatus.textContent=error.message;bookingStatus.className="status-message error";}
+});
+bookingForm.addEventListener("submit",async(e)=>{
+ e.preventDefault();if(!selectedSlot)return;
+ const submit=document.getElementById("confirmBooking");submit.disabled=true;bookingStatus.textContent="Reserving your consultation…";
+ const customer={name:document.getElementById("bookName").value,email:document.getElementById("bookEmail").value,company:document.getElementById("bookCompany").value,country:document.getElementById("bookCountry").value,website:document.getElementById("bookWebsite").value,project:document.getElementById("bookProject").value};
+ try{
+  const result=await callFunction("create-booking",{serviceSlug:document.getElementById("serviceType").value,startAt:selectedSlot.startAt,timezone:"Africa/Cairo",customer});
+  bookingStatus.className="status-message success";bookingStatus.textContent="Confirmed. Reference: "+result.bookingRef+". Check your email for the details.";
+  bookingForm.reset();bookingForm.hidden=true;slotContainer.innerHTML="";selectedSlot=null;
+ }catch(error){bookingStatus.className="status-message error";bookingStatus.textContent=error.message;}
+ finally{submit.disabled=false;}
+});
+document.getElementById("contactForm").addEventListener("submit",async(e)=>{
+ e.preventDefault();const form=e.currentTarget,button=document.getElementById("sendEnquiry"),status=document.getElementById("contactStatus");
+ button.disabled=true;status.className="status-message";status.textContent="Sending your enquiry…";
+ const data=Object.fromEntries(new FormData(form).entries());
+ try{const result=await callFunction("contact-lead",data);status.className="status-message success";status.textContent=result.notification==="sent"?"Thank you. Your enquiry has been sent. We’ll be in touch.":"Thank you. Your enquiry has been securely received. Codify can review it in the private studio dashboard.";form.reset();}
+ catch(error){status.className="status-message error";status.textContent=error.message+" You can also email codify.websites@gmail.com.";}
+ finally{button.disabled=false;}
+});
+</script>
+</body>
+</html>
