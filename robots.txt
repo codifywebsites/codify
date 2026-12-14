@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://codifywebsites.github.io/codify/sitemap.xml
