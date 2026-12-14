@@ -1,1 +1,0 @@
-GitHub contents write permission check. This temporary file will be removed after the check.
