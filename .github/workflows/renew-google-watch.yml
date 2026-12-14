@@ -1,0 +1,27 @@
+name: Reconcile and renew Google Calendar sync
+
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      GOOGLE_SYNC_SECRET: ${{ secrets.GOOGLE_SYNC_SECRET }}
+    steps:
+      - name: Reconcile calendar changes and renew expiring watch
+        if: ${{ env.GOOGLE_SYNC_SECRET != '' }}
+        env:
+          FUNCTION_URL: https://spgbhbxkgtglsvlnrrbu.supabase.co/functions/v1/google-calendar-renew
+        run: |
+          set -euo pipefail
+          curl --fail-with-body --silent --show-error \
+            -X POST "$FUNCTION_URL" \
+            -H "x-codify-sync-secret: $GOOGLE_SYNC_SECRET" \
+            -H "Content-Type: application/json" \
+            -d '{}'
